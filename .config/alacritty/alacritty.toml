@@ -1,0 +1,131 @@
+# Alacritty Configuration - Purple-Pink Theme (Neofetch Optimized)
+# Save this as ~/.config/alacritty/alacritty.toml
+
+[window]
+# Window opacity - balanced for readability with neofetch ASCII art
+opacity = 0.5
+
+# Window padding - extra space to frame neofetch nicely
+padding = { x = 15, y = 15 }
+
+# Window decorations
+decorations = "full"
+
+# Startup mode
+startup_mode = "Windowed"
+
+# Dynamic title
+dynamic_title = true
+
+[scrolling]
+# Maximum number of lines in the scrollback buffer
+history = 10000
+
+# Number of lines scrolled per scroll action
+multiplier = 3
+
+[font]
+# Font configuration
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+
+# Font size - optimized for neofetch display
+size = 11.5
+
+# Offset adjustments
+offset = { x = 0, y = 1 }
+
+[colors]
+# Purple-Pink Cyberpunk Theme
+[colors.primary]
+background = "#0a0a0a"  # Deep space purple-black
+foreground = "#f0d0f0"  # Soft pink-white
+
+[colors.cursor]
+text = "#0d0617"
+cursor = "#ff6ec7"  # Vibrant pink cursor
+
+[colors.selection]
+text = "CellForeground"
+background = "#4a2555"  # Rich purple selection
+
+[colors.normal]
+black = "#1a0a1f"      # Deep purple-black
+red = "#ff6b9d"        # Candy pink
+green = "#bd93f9"      # Lavender purple
+yellow = "#f1a9e6"     # Light magenta-pink
+blue = "#9d7cd8"       # Medium purple
+magenta = "#ff79c6"    # Hot pink
+cyan = "#c49fdf"       # Purple-cyan
+white = "#f0d0f0"      # Pale pink-white
+
+[colors.bright]
+black = "#4a2555"      # Purple-gray
+red = "#ffaac9"        # Bright pink
+green = "#d4a5ff"      # Bright lavender
+yellow = "#ffc4ed"     # Bright pink-yellow
+blue = "#b89ee6"       # Bright purple
+magenta = "#ff9ddb"    # Neon pink
+cyan = "#dbb3f5"       # Bright purple-cyan
+white = "#ffffff"      # Pure white
+
+# Dim colors for less important text
+[colors.dim]
+black = "#2d1b3d"
+red = "#cc5679"
+green = "#9575cc"
+yellow = "#c287b8"
+blue = "#7d63ad"
+magenta = "#cc6199"
+cyan = "#9d7faf"
+white = "#c0a0c0"
+
+[cursor]
+# Cursor style - glowing block effect
+style = { shape = "Block", blinking = "On" }
+
+# Blink interval in milliseconds
+blink_interval = 700
+
+# Cursor unfocused hollow
+unfocused_hollow = true
+
+[mouse]
+# Hide cursor when typing
+hide_when_typing = true
+
+[selection]
+# Characters that are used as separators for "semantic words"
+semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
+
+# When set to true, selected text will be copied to the primary clipboard
+save_to_clipboard = true
+
+[keyboard]
+# Key bindings
+bindings = [
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+  { key = "Insert", mods = "Shift", action = "PasteSelection" },
+  { key = "Key0", mods = "Control", action = "ResetFontSize" },
+  { key = "Equals", mods = "Control", action = "IncreaseFontSize" },
+  { key = "Plus", mods = "Control", action = "IncreaseFontSize" },
+  { key = "Minus", mods = "Control", action = "DecreaseFontSize" },
+  { key = "N", mods = "Control|Shift", action = "SpawnNewInstance" },
+]
+
+[bell]
+# Visual bell configuration - pink flash
+animation = "EaseOutExpo"
+duration = 100
+color = "#ff79c6"
+
+[env]
+# Environment variables
+TERM = "xterm-256color"# Alacritty config
+
+
+
+
